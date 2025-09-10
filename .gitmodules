@@ -1,6 +1,6 @@
 [submodule "src/hardhat-ccip-contracts"]
 	path = src/hardhat-ccip-contracts
-	url = https://github.com/LZeroAnalytics/hardhat-ccip-contracts.git
+	url = https://github.com/0xBloctopus/hardhat-ccip-contracts.git
 [submodule "src/ccip-ui"]
 	path = src/ccip-ui
-	url = git@github.com:LZeroAnalytics/ccip-ui.git
+	url = git@github.com:0xBloctopus/ccip-ui.git
