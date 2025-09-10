@@ -10,10 +10,10 @@ def run(plan, args = {}):
     env = args["env"]
     
     # Initialize packages with environment
-    chainlink_pkg = import_module("github.com/LZeroAnalytics/chainlink-node-package@{}/main.star".format(env))
-    hardhat_package = import_module("github.com/LZeroAnalytics/hardhat-package@{}/main.star".format(env))   
+    chainlink_pkg = import_module("github.com/0xBloctopus/chainlink-node-package@{}/main.star".format(env))
+    hardhat_package = import_module("github.com/0xBloctopus/hardhat-package@{}/main.star".format(env))   
     # Setup hardhat environment for contracts deployment
-    hardhat_package.run(plan, image=HARDHAT_IMAGE+"-"+env) #project_url="github.com/LZeroAnalytics/hardhat-ccip-contracts"#, image="fravlaca/hardhat-ccip-contracts:0.1.0")
+    hardhat_package.run(plan, image=HARDHAT_IMAGE+"-"+env) #project_url="github.com/0xBloctopus/hardhat-ccip-contracts"#, image="fravlaca/hardhat-ccip-contracts:1.0.3")
     networks = {}
     for chain in config["chains"]:
         networks[chain["name"]] = {
